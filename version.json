@@ -2,6 +2,6 @@
   "versionCode": 2,
   "versionName": "0.2.0",
   "apkUrl": "https://raw.githubusercontent.com/matttexe/ev-cam-releases/main/ev-2.apk",
-  "sha256": "3ed7586509e87afa5acba2061a7ea6261955c9c20bb95aa711e9b7f550d4e240",
+  "sha256": "b867aab48695ba19e17844e100deef6d4b97d6dfaec7b9ac9d340a5766622940",
   "notes": "Atualizacao OTA: o app passa a se atualizar sozinho pelo menu."
 }
