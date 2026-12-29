@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/matttexe/ev-cam-releases/main/ev-6.apk",
-  "sha256": "8a4a9dcfef1a1c7a78a7304412ac571c70b4da95d761c08eab5b652d10af4985",
-  "notes": "Icone do app, front mais caprichado e animacoes de carregamento. Inclui o PTZ perfil Yoosee."
+  "versionCode": 7,
+  "versionName": "0.3.4",
+  "apkUrl": "https://raw.githubusercontent.com/matttexe/ev-cam-releases/main/ev-7.apk",
+  "sha256": "f390e14cf0c1cad7d545d06246e084fa6eedda4d82325401d9ac67a4f371210c",
+  "notes": "Player RTSP mais fluido no movimento: leitura bufferizada, socket tunado e buffer do decoder maior."
 }
