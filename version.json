@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/matttexe/ev-cam-releases/main/ev-3.apk",
-  "sha256": "fa9ba7c5ac22fe0d9978ef05c02067f345ad521b49ce462846e2fb52c5138701",
-  "notes": "Controle da camera pelo controle (PTZ) e visual novo."
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/matttexe/ev-cam-releases/main/ev-4.apk",
+  "sha256": "5b42b28149c440888039ee0d58fa999620fd1a36680657671112837c4a1ac558",
+  "notes": "Menu abre com o botao de menu do controle ou 5 toques no OK; movimento por toque."
 }
